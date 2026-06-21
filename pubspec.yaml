@@ -1,0 +1,61 @@
+name: mitti_khata
+description: "Mitti Khata — India's Environmental Land Passport. Government of Madhya Pradesh."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── Navigation ──
+  go_router: ^14.2.0
+
+  # ── State Management ──
+  provider: ^6.1.2
+  flutter_riverpod: ^2.6.1
+
+  # ── Local Storage ──
+  shared_preferences: ^2.3.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # ── Animations ──
+  flutter_animate: ^4.5.0
+
+  # ── Fonts ──
+  google_fonts: ^6.2.1
+
+  # ── Icons ──
+  cupertino_icons: ^1.0.8
+
+  # ── Utilities ──
+  intl: ^0.20.2
+  collection: ^1.18.0
+  http: ^1.2.1
+  speech_to_text: ^7.0.0
+  flutter_tts: ^4.2.0
+  connectivity_plus: ^6.1.0
+  flutter_markdown: ^0.7.4+3
+  # ── Localization ──
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: 2.4.13
+  hive_generator: ^2.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+
+
